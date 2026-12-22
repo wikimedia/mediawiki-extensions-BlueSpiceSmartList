@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"bs-smartlist-ve-userlistinspector-groups": "گروپس",
@@ -12,5 +13,42 @@
 	"bs-smartlist-ve-whatlinkshere-title": "ایں ورقے نال لنک",
 	"bs-smartlist-ve-tab-main": "عمومی",
 	"bs-smartlist-ve-tab-advanced": "ودھایا",
-	"bs-smartlist-ve-tab-appearance": "شکل و صورت"
+	"bs-smartlist-ve-tab-appearance": "شکل و صورت",
+	"bs-smartlist-desc": "وکی دیاں آخری پنج تبدیلیاں لسٹ وچ ݙکھیندی ہے",
+	"prefs-smartlist": "ہوشیار لسٹ",
+	"bs-smartlist-recent-changes": "حالیہ تبدیلیاں",
+	"bs-smartlist-no-entries": "کُئی نتیجہ کائنی ملیا۔",
+	"bs-smartlist-invalid-namespaces": "ݙتے ڳئے {{PLURAL:$1|ناں تھاں غلط ہے|ناں تھاں غلط ہِن}}: $2۔",
+	"bs-smartlist-invalid-target": "ݙتا ڳیا نشانہ درست صفحہ عنوان کائنی",
+	"bs-smartlist-comment": "تبصرہ: $1۔",
+	"bs-smartlist-sort-asc": "چڑھدی",
+	"bs-smartlist-sort-desc": "لہندی",
+	"bs-smartlist-day": "ݙینہ",
+	"bs-smartlist-week": "ہفتہ",
+	"bs-smartlist-month": "مہینہ",
+	"bs-smartlist-time": "ویلا",
+	"bs-smartlist-title": "عنوان",
+	"bs-smartlist-mostvisitedpages": "سب توں ودھ ݙٹھے ڳئے صفحے",
+	"bs-smartlist-mosteditedpages": "سب توں ودھ سودھے ڳئے صفحے",
+	"bs-smartlist-mostactiveusers": "سب توں ودھ سرگرم ورتن آلا (سودھاں نال)",
+	"bs-smartlist-lastedits": "میݙیاں سودھاں",
+	"bs-smartlist-noedits": "کُئی سودھ کائنی ملی۔",
+	"bs-smartlist-mostactiveusersdesc": "سب توں ودھ سرگرم ورتن آلیاں دی لسٹ انہاں دیاں سودھاں نال ترتیب ݙتی",
+	"bs-smartlist-mosteditedpagesdesc": "سب توں ودھ سودھے ڳئے صفحیاں دی لسٹ انہاں دیاں سودھاں نال ترتیب ݙتی",
+	"bs-smartlist-mostvisitedpagesdesc": "سب توں ودھ ݙٹھے ڳئے صفحیاں دی لسٹ انہاں دے ݙیکھݨ نال ترتیب ݙتی",
+	"bs-smartlist-lasteditsdesc": "اوہناں صفحیاں دی لسٹ جنہاں کوں تساں سودھیا ہے۔",
+	"bs-smartlist-hitcounter-missing": "ایکسٹینشن <a target='blank' href='https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:HitCounters'>HitCounters</a> تنصیب تھیوݨی چاہیدی ہے۔",
+	"bs-smartlist-ve-userlist-title": "ورتن آلا لسٹ",
+	"bs-smartlist-ve-userlistinspector-limit": "ݙکھائے ڳئے ورتن آلیاں دی حد",
+	"bs-smartlist-ve-userlistinspector-no-users": "چُݨے ڳئے گروپ وچ کُئی ورتن آلا کائنی۔ اوندے ورتن آلا درج کرݨ کیتے ٻیا گروپ چُݨو",
+	"bs-smartlist-ve-userlistinspector-no-group": "کُئی گروپ کائنی چُݨیا ڳیا۔ اوندے ورتن آلا درج کرݨ کیتے گروپ چُݨو",
+	"bs-smartlist-droplet-userlist-desc": "چُݨے ونڄ سڳݨ آلے گروپاں دے رکناں دی لسٹ",
+	"bs-smartlist-droplet-newbies-desc": "وکی وچ نویں ورتن آلیاں دی لسٹ",
+	"bs-smartlist-droplet-recent-changes-desc": "حال وچ بدلے ڳئے صفحیاں دی لسٹ",
+	"bs-smartlist-droplet-toplist-name": "سب توں ودھ ݙٹھے ڳئے صفحے",
+	"bs-smartlist-droplet-toplist-desc": "وکی دے سب توں ودھ ݙٹھے ڳئے صفحیاں دی لسٹ",
+	"bs-smartlist-droplet-what-links-here-name": "ایں صفحے دے لنک",
+	"bs-smartlist-droplet-what-links-here-desc": "اوہناں صفحیاں دی لسٹ جیڑھے ایں صفحے نال لنک کریندن",
+	"bs-smartlist-error-mode-not-found": "مقرر طرز کائنی ملیا",
+	"bs-smartlist-input-validator-invalid mode": "\"$1\" کیتے قدر \"$2\" درست SmartList طرز کائنی"
 }
