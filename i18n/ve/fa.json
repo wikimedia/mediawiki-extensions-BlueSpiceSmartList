@@ -3,7 +3,8 @@
 		"authors": [
 			"Amir1arch",
 			"FarsiNevis",
-			"Jeeputer"
+			"Jeeputer",
+			"LProfo"
 		]
 	},
 	"bs-smartlist-ve-smartlistinspector-count": "تعداد",
@@ -17,5 +18,7 @@
 	"bs-smartlist-ve-sort-time-label": "زمان",
 	"bs-smartlist-ve-sort-title-label": "عنوان",
 	"bs-smartlist-ve-newbiesinspector-count": "شمار",
-	"bs-smartlist-ve-mode-changesofweek-label": "تغییرات هفته"
+	"bs-smartlist-ve-mode-changesofweek-label": "تغییرات هفته",
+	"bs-smartlist-ve-inspector-trim-label": "بیشینهٔ طول عنوان صفحه‌ها",
+	"bs-smartlist-ve-inspector-trimtext-label": "بیشینهٔ طول محتوای صفحه"
 }
